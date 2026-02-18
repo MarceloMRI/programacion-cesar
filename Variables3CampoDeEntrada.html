@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables3</title>
+    <script>
+        document.addEventListener('DOMContentLoaded', function(){
+            document.querySelector('#form').onsubmit = function() {
+                const name = document.querySelector('#name').value;
+                alert(`Hello ${name}!`);
+            };
+        }
+    );
+    </script>
+
+</head>
+<body>
+    <form id="form">
+        <input id="name" autocomplete="off" autofocus placeholder="Naame">
+        <input type="submit" value="Enviare">
+
+    </form>
+</body>
+</html>

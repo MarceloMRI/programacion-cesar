@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- Define que es un documento HTML5 -->
+
+<html lang="es">
+<!-- Abre el documento HTML en idioma español -->
+
+<head>
+    <!-- Sección de metadatos y configuración (no se ve en la página) -->
+    
+    <meta charset="UTF-8">
+    <!-- Define que use caracteres UTF-8 (para acentos, tildes, etc.) -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hace que la página sea responsive (se adapte a celulares, tablets, etc.) -->
+    
+    <title>Tareas0-2</title>
+    <!-- Define el título que aparece en la pestaña del navegador -->
+    
+    <script>
+    <!-- Abre una sección de código JavaScript -->
+    
+        document.addEventListener('DOMContentLoaded', ()=> {
+        <!-- Espera a que toda la página HTML cargue antes de ejecutar el código -->
+        
+            document.querySelector('#new-task').onsubmit = () => {
+            <!-- Busca el formulario con id "new-task" y ejecuta este código cuando lo envíes (submit) -->
+            
+            const li = document.createElement('li');
+            <!-- Crea un nuevo elemento de lista <li> -->
+            
+            li.innerText=document.querySelector('#task').value;
+            <!-- Obtiene lo que escribiste en el input con id "task" y lo coloca como texto en el <li> -->
+            
+            document.querySelector('#tasks').append(li);
+            <!-- Añade (agrega) el <li> que creamos a la lista con id "tasks" -->
+            
+            document.querySelector('#task').value='';
+            <!-- Limpia/resetea el input, dejando vacío el casillero de texto -->
+            
+            return false;
+            <!-- Evita que el formulario se envíe de forma tradicional (recarga de página) -->
+            
+            };
+            <!-- Cierra la función del submit -->
+
+        });
+        <!-- Cierra el evento DOMContentLoaded -->
+        
+    </script>
+    <!-- Cierra la sección de JavaScript -->
+    
+</head>
+<!-- Cierra la sección head -->
+
+<body>
+<!-- Abre el cuerpo de la página (lo que se ve) -->
+
+    <h1>Tasks</h1>
+    <!-- Título principal que dice "Tasks" -->
+    
+    <ul id="tasks">
+    <!-- Crea una lista sin orden (sin números ni puntos) con id "tasks" donde irán las tareas -->
+    
+    </ul>
+    <!-- Cierra la lista -->
+    
+    <form id="new-task">
+    <!-- Crea un formulario con id "new-task" para agregar nuevas tareas -->
+    
+        <input id="task" autocomplete="off" autofocus placeholder="New Task">
+        <!-- Input (casillero) donde escribes la tarea:
+             - id="task" → para identificarlo
+             - autocomplete="off" → no sugiere tareas anteriores
+             - autofocus → el cursor empieza aquí automáticamente
+             - placeholder="New Task" → texto gris que desaparece cuando escribes -->
+        
+        <input type="submit">
+        <!-- Botón de envío (submit) para agregar la tarea -->
+    
+    </form>
+    <!-- Cierra el formulario -->
+   
+</body>
+<!-- Cierra el body -->
+
+</html>
+<!-- Cierra el documento HTML -->

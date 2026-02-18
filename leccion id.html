@@ -1,0 +1,34 @@
+<!DOCTYPE html>                         <!-- declara que el documento es HTML5 -->
+<html lang="es">                        <!-- elemento raíz; idioma del documento = español -->
+<head>                                  <!-- inicio de la cabecera (metadatos, scripts, título) -->
+  <meta charset="utf-8" />              <!-- establece la codificación de caracteres -->
+  <title>Ejemplo IDs</title>            <!-- título que aparece en la pestaña del navegador -->
+  <script>
+                                        // Espera a que todo el DOM esté cargado antes de ejecutar el código
+    document.addEventListener('DOMContentLoaded', function() {
+                                        // Busca y guarda la referencia al elemento con id="counter"
+      const counterrEl = document.getElementById('counteer'); // referencia al <h1>
+                                        // Busca y guarda la referencia al elemento con id="message"
+      const messageEl = document.getElementById('message'); // referencia al <p>
+                                        // Busca y guarda la referencia al elemento con id="btn"
+      const btnEl = document.getElementById('btn'); // referencia al <button>
+
+      let counterr = 10;                  // variable que mantiene el valor del contador
+
+      counterrEl.textContent = counterr;  // pone el valor inicial (0) dentro del <h1>
+      messageEl.textContent = 'Presiona el botón para aumentar el contador'; // texto instructivo en el <p>
+
+                                         // Añade un manejador de evento que se ejecuta cuando se hace click en el botón
+      btnEl.addEventListener('click', function() {
+        counterr++;                          // incrementa la variable contador en 1
+        counterrEl.textContent = counterr;    // actualiza el texto del <h1> con el nuevo valor
+      });                                   // fin del listener del botón
+    });                                     // fin del event listener DOMContentLoaded
+  </script>                                 <!-- fin del script -->
+</head>                                     <!-- fin de la cabecera -->
+<body>                                      <!-- inicio del cuerpo visible de la página -->
+  <h1 id="counteer">0</h1>                   <!-- encabezado que mostrará el contador; tiene id para acceder desde JS -->
+  <p id="message"></p>                      <!-- párrafo para mensajes; inicio vacío, se completa desde JS -->
+  <button id="btn">Click aquí</button>      <!-- botón que el usuario presiona para aumentar el contador -->
+</body>                                     <!-- fin del cuerpo -->
+</html>                                     <!-- fin del documento -->

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Marcelo</title>
+
+        <script>
+            function volver_texto() {
+                document.querySelector("h1").innerText = "Hola Marcelo";
+                document.querySelector("h1").style.color = "black";
+                document.querySelector("h1").style.backgroundColor = "white";
+            }
+            
+            function cambia_texto() {
+                document.querySelector("h1").innerText = "Hola Mundo!!";
+            }
+
+            function saludo() {
+                let nombre = document.querySelector("input").value;
+                alert("Hola " + nombre);
+            }
+
+            function cambia_color() {
+                document.querySelector("h1").style.color = "red";
+            }
+
+            function cambia_fondo() {
+                document.querySelector("h1").style.backgroundColor = "black";
+            }
+        </script>
+
+    </head>
+    <body>
+        <button onclick="volver_texto()">Volver..</button>
+        <h1>Hola Marcelo</h1>
+        <input type="text" placeholder="ingresa tu nombre">
+        <button onclick="saludo()" >Aceptar</button>
+        <button onclick="cambia_texto()">Cambiar Texto</button>
+        <button onclick="cambia_color()">Cambiar color</button>
+        <button onclick="cambia_fondo()">Cambiar Fondo</button>
+</html>

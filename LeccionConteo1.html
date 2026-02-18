@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <script>
+        let  counter = 0;
+
+        function count() {
+            counter++;                              //incrementa en 1 la variable counter
+            document.querySelector('#counter').innerHTML = counter;
+            
+            if (counter % 10 === 0){                //esta linea se lee asi: si la variable counter dividido 10 tiene un resto que es exactamente igual a cero
+                alert(`El conteo es ${counter}!`);  //alertarme que "El conteo es VALOR DE CONTER ACTUAL"
+            }
+
+        }
+
+    </script>
+    <title>Conteo1</title>
+</head>
+
+<body>
+    <h1 id="counter">0</h1>
+    <button onclick="count()">Click aqui</button>
+    
+</body>
+
+</html>

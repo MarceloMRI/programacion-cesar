@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tareas 0</title>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.querySelector('#new-tasks');
+            const input = document.querySelector('#task');
+            const lista = document.querySelector('#tasks');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();  // Evita recarga página
+                
+                // Crear nueva tarea
+                const li = document.createElement('li');
+                li.innerText = input.value;
+                
+                // Agregar a lista
+                lista.appendChild(li);
+                
+                // Limpiar input
+                input.value = '';
+                input.focus();
+            });
+        });
+    </script>
+</head>
+<body>
+    <h1>Tareas ✅😅</h1>
+    <ul id="tasks"></ul>
+    <form id="new-tasks">
+        <input id="task" autocomplete="off" autofocus placeholder="New task">
+        <input type="submit" value="Agregar">
+    </form>
+</body>
+</html>
